@@ -1,3 +1,11 @@
+---
+
+tags:
+- main course
+- vegan
+
+---
+
 # Bolognese
 
 ## Ingredients 
