@@ -4,37 +4,37 @@
 30 minutes
 
 ## Ingredients
-1 (14 ounce) package extra-firm tofu
+* 1 (14 ounce) package extra-firm tofu
 
-1 onion, chopped
+* 1 onion, chopped
 
-1 egg
+* 1 egg
 
-½ cup bread crumbs
+* ½ cup bread crumbs
 
-½ cup grated Parmesan cheese
+* ½ cup grated Parmesan cheese
 
-1 tablespoon Worcestershire sauce
+* 1 Tbsp Worcestershire sauce
 
-1 ¼ teaspoons chopped fresh basil
+* 1 ¼ tsp chopped fresh basil
 
-1 ¼ teaspoons chopped fresh marjoram
+* 1 ¼ tsp chopped fresh marjoram
 
-1 ¼ teaspoons chopped fresh rosemary
+* 1 ¼ tsp chopped fresh rosemary
 
-1 ¼ teaspoons chopped fresh oregano
+* 1 ¼ tsp chopped fresh oregano
 
-1 ¼ teaspoons chopped fresh thyme
+* 1 ¼ tsp chopped fresh thyme
 
-1 teaspoon red pepper flakes
+* 1 tsp red pepper flakes
 
-1 teaspoon salt
+* 1 tsp salt
 
-½ teaspoon hot sauce
+* ½ tsp hot sauce
 
-½ teaspoon minced garlic
+* ½ tsp minced garlic
 
-¼ cup olive oil
+* ¼ cup olive oil
 
 ## Method
 Preheat oven to 400 degrees F (200 degrees C). Line a baking sheet with aluminum foil.
@@ -43,6 +43,6 @@ Place tofu onto a plate and place another plate on top. Set a 3- to 5-pound weig
 
 Place tofu in a large bowl. Add onion, egg, bread crumbs, Parmesan cheese, Worcestershire sauce, basil, marjoram, rosemary, oregano, thyme, red pepper flakes, salt, hot sauce, and garlic; mix well with your hands until thoroughly combined.
 
-Drizzle some olive oil on the lined baking sheet. Form tablespoonfuls of tofu mixture into balls and arrange in rows on the baking sheet. Drizzle remaining olive oil over meatballs.
+Drizzle some olive oil on the lined baking sheet. Form Tbspfuls of tofu mixture into balls and arrange in rows on the baking sheet. Drizzle remaining olive oil over meatballs.
 
 Bake in the preheated oven until browned and firm to the touch, 25 to 30 minutes.

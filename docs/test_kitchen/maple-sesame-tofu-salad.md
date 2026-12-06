@@ -11,13 +11,13 @@ Crispy Maple Sesame Tofu:
 
 300g firm tofu
 
-1 tbsp Canadian maple syrup
+1 Tbsp Canadian maple syrup
 
 1 tsp soy sauce
 
-1 tbsp corn starch
+1 Tbsp corn starch
 
-1 tbsp sesame seeds
+1 Tbsp sesame seeds
 
 2 tsp olive oil
 
@@ -33,15 +33,15 @@ Other:
 
 Dressing:
 
-2 tbsp smooth peanut butter
+2 Tbsp smooth peanut butter
 
 Juice from 1/2 lime
 
-1 tbsp Canadian maple syrup
+1 Tbsp Canadian maple syrup
 
-1 tbsp soy sauce
+1 Tbsp soy sauce
 
-Preheat the oven to 200&deg;C. Line two bakking trays with baking paper.
+Preheat the oven to 200&deg;C. Line two baking trays with baking paper.
 
 Add the rice to a tray with the olive oil and soy sauce. Toss until evenly coated and spread the rice out in an even layer. Bake for 15-20 minutes (on the lower rack in the oven), until lightly golden - avoid overcooking.
 

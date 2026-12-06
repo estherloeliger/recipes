@@ -35,7 +35,7 @@ Mix together soy sauce, rice vinegar, honey, sesame oil, and chili oil.
 ## Instructions
 1. Season the chicken with salt, white pepper, garlic powder, and onion powder.
 
-2. Add the [potato starch and water, mixing until everything is evenly coated.
+2. Add the potato starch and water, mixing until everything is evenly coated.
 
 3. Pour the mixture into a hot, oiled pan and spread into an even layer.
 

@@ -1,13 +1,10 @@
 # Japanese chicken meatballs
 
-!!! note
-    test
-
 ## Ingredients
-* 2 tbsp soy sauce
-* 2 tbsp mirin
-* 2 tbsp sake
-* 1 tbsp sugar
+* 2 Tbsp soy sauce
+* 2 Tbsp mirin
+* 2 Tbsp sake
+* 1 Tbsp sugar
 
 Optional:
 * Sesame seeds

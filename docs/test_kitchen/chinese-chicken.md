@@ -3,17 +3,17 @@
 ## Ingredients
 * 2 chicken breasts
 * 1 piece ginger
-* 3tbsp cooking wine
-* 2tbsp light soy sauce
+* 3Tbsp cooking wine
+* 2Tbsp light soy sauce
 * 1 egg
-* 6tbsp cornstarch
+* 6Tbsp cornstarch
 * 1 bunchof green onions
 * Oil for frying
 
 ### Sauce: 
-* 2 tbsp light soy sauce
-* 1 tbsp darkk soy sauce
-* 1/2 tbsp sugar
+* 2 Tbsp light soy sauce
+* 1 Tbsp dark soy sauce
+* 1/2 Tbsp sugar
 * 1/2 tsp Chinese five spice
 * A little chicken powder
 * 1.5 cups water

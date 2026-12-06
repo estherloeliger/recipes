@@ -10,10 +10,10 @@
 
 * 1 clove garlic
 
-* 1 btsp white miso paste
+* 1 Tbsp white miso paste
 
-* 1 tbsp light soy sauce
+* 1 Tbsp light soy sauce
 
-* 2 tbsp of lime juice
+* 2 Tbsp of lime juice
 
-* 2 tbsp olive oil
+* 2 Tbsp olive oil

@@ -18,10 +18,10 @@ Bottom: slightly smaller (tapered sides)
 ## Ingredients
 * 300g soaked rice (short grain rice)
 * 160 ml water
-* 2 tbsp cornstarch
+* 2 Tbsp cornstarch
 * 1 tsp instant yeast
-* 1.5 tbsp vegetable oil
-* 1 tbsp sugar
+* 1.5 Tbsp vegetable oil
+* 1 Tbsp sugar
 * 1 tsp salt
 
 ## Instructions
